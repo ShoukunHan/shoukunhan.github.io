@@ -2,8 +2,8 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kshqsz-181717?style=flat-square&logo=github)](https://github.com/Kshqsz)
-[![Website](https://img.shields.io/badge/Website-kshqsz.github.io-4285F4?style=flat-square&logo=google-chrome&logoColor=white)](https://kshqsz.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-ShoukunHan-181717?style=flat-square&logo=github)](https://github.com/ShoukunHan)
+[![Website](https://img.shields.io/badge/Website-shoukunhan.github.io-4285F4?style=flat-square&logo=google-chrome&logoColor=white)](https://shoukunhan.github.io)
 [![Email](https://img.shields.io/badge/Email-shoukunhan@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shoukunhan@gmail.com)
 
 </div>
@@ -17,7 +17,7 @@
 
 This repository hosts my academic homepage built with Jekyll, based on the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
 
-**🔗 Visit: [https://kshqsz.github.io](https://kshqsz.github.io)**
+**🔗 Visit: [https://shoukunhan.github.io](https://shoukunhan.github.io)**
 
 ## 👨‍💻 About Me
 
@@ -73,8 +73,8 @@ I received my B.S. in Computer Science from Suzhou University of Science and Tec
 ## 🔥 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Kshqsz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Kshqsz&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ShoukunHan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ShoukunHan&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
 ---
@@ -83,7 +83,7 @@ I received my B.S. in Computer Science from Suzhou University of Science and Tec
 
 This repository hosts my academic homepage built with Jekyll, based on the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
 
-**🔗 Visit: [https://kshqsz.github.io](https://kshqsz.github.io)**
+**🔗 Visit: [https://shoukunhan.github.io](https://shoukunhan.github.io)**
 
 ---
 
